@@ -1,0 +1,212 @@
+/* =========================
+   PURE LEAF — VEGAN RESTAURANT
+   Custom Styles
+========================= */
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: #f6f9f5;
+  color: #2b2b2b;
+  line-height: 1.6;
+}
+
+.section-pad {
+  padding: 80px 0;
+}
+
+.section-alt {
+  background: #eef5ea;
+}
+
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 36px;
+  font-weight: 600;
+}
+
+.section-subtitle {
+  color: #6c757d;
+}
+
+.text-accent {
+  color: #4CAF50;
+}
+
+/* Navbar */
+.ember-nav {
+  background: white;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.ember-logo {
+  width: 40px;
+}
+
+.brand-name {
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.brand-tagline {
+  display: block;
+  font-size: 12px;
+  color: #777;
+}
+
+.nav-link {
+  font-weight: 500;
+  color: #333;
+}
+
+.nav-link:hover {
+  color: #4CAF50;
+}
+
+/* Buttons */
+.btn-ember {
+  background: #4CAF50;
+  color: white;
+  border: none;
+}
+
+.btn-ember:hover {
+  background: #3e8e41;
+  color: white;
+}
+
+.btn-outline-ember {
+  border: 2px solid #4CAF50;
+  color: #4CAF50;
+}
+
+.btn-outline-ember:hover {
+  background: #4CAF50;
+  color: white;
+}
+
+/* Hero */
+.ember-hero {
+  background: linear-gradient(120deg,#f2f7ef,#e8f3e4);
+}
+
+.hero-title {
+  font-family: 'Playfair Display', serif;
+}
+
+.hero-subtitle {
+  color: #555;
+}
+
+.hero-image-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.hero-image-card img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+}
+
+.hero-image-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 20px;
+  background: rgba(0,0,0,0.4);
+  color: white;
+}
+
+/* Badges */
+.badge-pill {
+  background: #e6f4e3;
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+/* Menu cards */
+.ember-card {
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+  transition: 0.3s;
+  background: white;
+}
+
+.ember-card:hover {
+  transform: translateY(-5px);
+}
+
+.menu-price {
+  color: #4CAF50;
+  font-weight: 600;
+}
+
+.pill {
+  background: #f1f1f1;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  margin-right: 5px;
+}
+
+/* Gallery */
+.ember-swiper {
+  width: 100%;
+  height: 300px;
+}
+
+.swiper-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* Visit section */
+.visit-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.visit-item {
+  display: flex;
+  gap: 15px;
+  align-items: flex-start;
+}
+
+.visit-item i {
+  font-size: 20px;
+  color: #4CAF50;
+}
+
+.visit-label {
+  font-weight: 600;
+}
+
+.visit-value {
+  color: #555;
+}
+
+/* Footer */
+footer {
+  background: #1f2d1f;
+  color: white;
+  padding: 30px 0;
+  text-align: center;
+}
+
+/* Responsive */
+@media (max-width:768px) {
+  .hero-image-card img {
+    height: 250px;
+  }
+  .section-title {
+    font-size: 28px;
+  }
+}
